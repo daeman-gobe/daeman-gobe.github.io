@@ -1,0 +1,61 @@
+# 대만 블로그 — GitHub Pages (Jekyll)
+title: 대만 블로그
+tagline: 생활 속 돈이 되는 정보, 직접 확인하고 정리합니다
+description: >-
+  생활비·구독료·청약·여행 준비까지, 매일 쓰는 돈과 시간을 아껴 주는 정보를
+  직접 확인해서 정리하는 블로그입니다.
+
+# 한국어 / 한국 시간
+lang: ko-KR
+timezone: Asia/Seoul
+
+# 주소 (사용자 사이트: <username>.github.io)
+url: https://daeman-gobe.github.io
+baseurl: ""
+
+# 작성자 표기 — 실명·연락처 등 개인정보는 넣지 않습니다.
+author:
+  name: 대만
+  url: https://daeman-gobe.github.io/about/
+
+# 테마: 별도 gem 없이 직접 만든 레이아웃/스타일 사용
+# (GitHub Pages 기본 Jekyll 빌드에서 그대로 동작)
+
+# GitHub Pages에서 허용되는 플러그인만 사용
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+# 목록/페이지 기본값
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      comments: false
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+permalink: /:year/:month/:day/:title/
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github
