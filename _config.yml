@@ -46,6 +46,8 @@ defaults:
 
 markdown: kramdown
 highlighter: rouge
+# 글에 적힌 시각이 아직 오늘이어도 빌드 때 빠지지 않게 합니다.
+future: true
 kramdown:
   input: GFM
   hard_wrap: false
