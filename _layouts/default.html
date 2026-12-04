@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
   {% feed_meta %}
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16181c" media="(prefers-color-scheme: dark)">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥒</text></svg>">
 
@@ -18,7 +20,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="site-title" href="{{ '/' | relative_url }}">
-        <span class="logo">🥒</span>{{ site.title }}
+        <span class="logo" aria-hidden="true">대</span>{{ site.title }}
       </a>
       <nav class="site-nav" aria-label="주요 메뉴">
         <a href="{{ '/' | relative_url }}">홈</a>
