@@ -118,12 +118,12 @@ description: 평균 최고 14.7℃, 비 온 날 12.4일, 일몰 17:05. 크리스
 
 ## 가볼 곳 지도 링크
 
-- 리브라리아 레루: https://maps.google.com/?q=Livraria+Lello+Porto
-- 클레리고스 탑: https://maps.google.com/?q=Torre+dos+Clerigos+Porto
-- 볼량 시장: https://maps.google.com/?q=Mercado+do+Bolhao+Porto
-- 카페 마제스틱: https://maps.google.com/?q=Cafe+Majestic+Porto
-- 가이아 포트 와이너리: https://maps.google.com/?q=Grahams+Port+Lodge+Vila+Nova+de+Gaia
-- 루이스 1세 다리: https://maps.google.com/?q=Ponte+Luis+I+Porto
+- [리브라리아 레루](https://maps.google.com/?q=Livraria+Lello+Porto)
+- [클레리고스 탑](https://maps.google.com/?q=Torre+dos+Clerigos+Porto)
+- [볼량 시장](https://maps.google.com/?q=Mercado+do+Bolhao+Porto)
+- [카페 마제스틱](https://maps.google.com/?q=Cafe+Majestic+Porto)
+- [가이아 포트 와이너리](https://maps.google.com/?q=Grahams+Port+Lodge+Vila+Nova+de+Gaia)
+- [루이스 1세 다리](https://maps.google.com/?q=Ponte+Luis+I+Porto)
 
 겨울 포르투는 화려하진 않아도 비용이 낮고 사람이 적습니다.
 크리스마스 조명과 포트와인 한 잔이면 충분합니다.
