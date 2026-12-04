@@ -10,6 +10,7 @@ _layouts/              default / home / post / page 레이아웃
 assets/css/style.css   스타일 (라이트·다크 자동)
 index.html             글 목록 페이지
 about.md               소개 페이지 (/about/)
+privacy.md             개인정보처리방침 (/privacy/)
 404.html               없는 주소 안내
 _posts/                글 (마크다운)
 ```
@@ -40,7 +41,7 @@ git push
 ```
 
 GitHub API로 올릴 때는 `PUT /repos/daeman-gobe/daeman-gobe.github.io/contents/_posts/<파일명>` 를
-사용하면 됩니다(내용은 base64). 푸시 권한은 Pickle의 GitHub 연결에 이미 있습니다.
+사용하면 됩니다(내용은 base64). 저장소 푸시 권한이 연결된 환경에서 작업합니다.
 
 ## 글 쓸 때 지킬 것
 
@@ -48,6 +49,7 @@ GitHub API로 올릴 때는 `PUT /repos/daeman-gobe/daeman-gobe.github.io/conten
 - 인물 사진은 쓰지 않습니다. 풍경·음식·건물·제품 사진만 사용합니다.
 - 요금·일정·조건은 공식 안내를 확인하고 **확인 날짜**를 본문에 적습니다.
 - 제휴 링크가 있으면 본문에 그 사실을 밝힙니다.
+- 이미지는 `assets/images/<글슬러그>/` 폴더에 넣고 `/assets/images/...` 경로로 연결합니다.
 
 ## 나중에 붙일 것
 
