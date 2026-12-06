@@ -15,6 +15,7 @@ sitemap: false
     <generator>Jekyll</generator>
     <atom:link href="https://daeman-gobe.github.io/rss.xml" rel="self" type="application/rss+xml" />
 {%- for post in site.posts limit: 30 %}
+{%- assign body = post.content | replace: 'src="/', 'src="https://daeman-gobe.github.io/' | replace: 'href="/', 'href="https://daeman-gobe.github.io/' | replace: 'poster="/', 'poster="https://daeman-gobe.github.io/' %}
     <item>
       <title>{{ post.title | xml_escape }}</title>
       <link>{{ post.url | absolute_url | xml_escape }}</link>
@@ -23,7 +24,7 @@ sitemap: false
 {%- if post.categories.size > 0 %}
       <category>{{ post.categories | first | xml_escape }}</category>
 {%- endif %}
-      <description><![CDATA[{{ post.content | replace: ']]>', ']]]]><![CDATA[>' }}]]></description>
+      <description><![CDATA[{{ body | replace: ']]>', ']]]]><![CDATA[>' }}]]></description>
     </item>
 {%- endfor %}
   </channel>
