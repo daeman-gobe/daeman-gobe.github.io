@@ -158,6 +158,8 @@ author: 대만
 
 10시에 조명이 꺼지니 그 전에 사진을 남기세요.
 
+<figure><img src="/assets/images/2026-12-10-sapporo-snow-festival-2027/05_tr5_route.png" alt="09:00 오도리에서 시작해 낮 스스키노, 13:00 쓰도무, 저녁 다시 오도리 — 하루 동선 한눈에"><figcaption>09:00 오도리 → 낮 스스키노 → 13:00 쓰도무 → 저녁 다시 오도리</figcaption></figure>
+
 ## 숙소와 항공, 12월에 잡는 이유
 
 눈축제 기간 숙소는 빨리 찹니다.
