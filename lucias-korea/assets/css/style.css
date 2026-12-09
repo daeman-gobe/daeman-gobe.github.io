@@ -804,6 +804,19 @@ p { margin: 0 0 1rem; }
 }
 .form-note [data-form-message] { color: #f3d9c8; }
 
+/* Download CTA inside the signup band (free cheat sheet) */
+.signup-cta {
+  position: relative;
+  z-index: 1;
+}
+.signup-cta .btn { width: 100%; }
+.signup-cta .cta-note {
+  margin: 0.7rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: rgba(250, 245, 236, 0.62);
+}
+
 /* --- Partner strip ------------------------------------------------------ */
 .partner-row {
   display: flex;
