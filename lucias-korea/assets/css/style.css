@@ -1208,7 +1208,7 @@ p { margin: 0 0 1rem; }
   .footer-top { grid-template-columns: 1fr 1fr; gap: 2.4rem 3rem; }
 }
 @media (min-width: 1000px) {
-  .footer-top { grid-template-columns: 1.4fr 0.6fr 0.95fr 0.9fr; gap: 3rem; }
+  .footer-top { grid-template-columns: 1.32fr 0.58fr 0.9fr 1.2fr; gap: 2.5rem; }
 }
 .footer-brand p {
   max-width: 36ch;
