@@ -1139,6 +1139,7 @@ p { margin: 0 0 1rem; }
 @media (min-width: 800px) {
   .bundle { grid-template-columns: 1.15fr 0.85fr; align-items: center; gap: 2.5rem; }
 }
+.bundle .fine-print { color: rgba(250, 245, 236, 0.6); }
 .bundle-actions { display: grid; gap: 0.7rem; justify-items: start; }
 
 /* --- About / prose ------------------------------------------------------ */
@@ -1203,8 +1204,11 @@ p { margin: 0 0 1rem; }
   color: rgba(250, 245, 236, 0.78);
 }
 .footer-top { display: grid; gap: 2.2rem; }
-@media (min-width: 800px) {
-  .footer-top { grid-template-columns: 1.5fr 0.7fr 0.95fr; gap: 3rem; }
+@media (min-width: 620px) {
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 2.4rem 3rem; }
+}
+@media (min-width: 1000px) {
+  .footer-top { grid-template-columns: 1.4fr 0.6fr 0.95fr 0.9fr; gap: 3rem; }
 }
 .footer-brand p {
   max-width: 36ch;
