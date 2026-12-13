@@ -1232,6 +1232,7 @@ p { margin: 0 0 1rem; }
   color: rgba(250, 245, 236, 0.82);
   text-decoration: none;
 }
+.footer-col a { white-space: nowrap; }
 .footer-col a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .footer-col p { margin: 0 0 0.55rem; font-size: 0.86rem; color: rgba(250, 245, 236, 0.6); }
 
