@@ -170,6 +170,13 @@ TEEVOGO 필터는 만원 초반입니다.
 
 <figure><img src="/assets/images/2026-12-12-food-waste-disposer-5years/05_fw5_fiveyear.png" alt="본체·필터·전기를 합친 5년 총비용"><figcaption>본체·필터·전기를 합친 5년 총비용</figcaption></figure>
 
+<div style="border:1px solid #e5e5e5;border-radius:10px;padding:16px 18px;margin:28px 0;background:#fafafa">
+<p style="margin:0 0 6px;font-weight:700">TEEVOGO HQD-260C (2.5L·470W·감량 90%)</p>
+<p style="margin:0 0 10px">글에서 계산한 19만5,460원 제품입니다. 가격은 판매처 사정에 따라 바뀝니다.</p>
+<p style="margin:0 0 10px"><a href="https://link.coupang.com/a/jq3DRMv1mS" target="_blank" rel="noopener sponsored" style="font-weight:700">쿠팡에서 오늘 가격 확인하기 →</a></p>
+<p style="margin:0;font-size:0.85em;color:#777">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+</div>
+
 ## 보조금이 순위를 바꿉니다
 
 지자체 보조금이 붙으면 계산이 달라집니다.
