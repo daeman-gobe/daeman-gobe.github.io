@@ -129,4 +129,4 @@ author: 대만
 - [금융감독원 전자공시 DART 「증권신고서 원문」 (2026.12.14 확인)](https://dart.fss.or.kr/)
 - [금융위원회 「기업공개(IPO) 공모주 일반청약자 참여기회 확대방안」 (2020.11.19)](https://m.blog.naver.com/blogfsc/222147574864)
 - [미래에셋증권 「공모주 일반청약자 배정방식 변경 안내」 (2021.1.11)](https://securities.miraeasset.com/public/mw/blog/html/20210111142333.html)
-- [한국거래소 KIND 「공모기업현황」 (2026.12.14 확인)](https://kind.krx.co.kr/main.do)
+- [한국거래소 KIND 「공모기업현황」 (2026.12.14 확인)](https://kind.krx.co.kr/)
