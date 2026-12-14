@@ -715,6 +715,14 @@ p { margin: 0 0 1rem; }
   text-transform: uppercase;
   color: var(--muted);
 }
+.price-line .price-was {
+  font-family: var(--ff-body);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+}
 
 /* --- Pills / badges ----------------------------------------------------- */
 .pill {
@@ -1118,6 +1126,16 @@ p { margin: 0 0 1rem; }
   line-height: 1;
   color: #f3d9c8;
 }
+.bundle .bundle-price .price-was {
+  font-family: var(--ff-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: rgba(250, 245, 236, 0.55);
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+  margin-right: 0.55rem;
+  vertical-align: 0.45rem;
+}
 .bundle .bundle-price small {
   font-family: var(--ff-body);
   font-size: 0.72rem;
@@ -1141,6 +1159,24 @@ p { margin: 0 0 1rem; }
 }
 .bundle .fine-print { color: rgba(250, 245, 236, 0.6); }
 .bundle-actions { display: grid; gap: 0.7rem; justify-items: start; }
+
+/* Free sample link ------------------------------------------------------- */
+.sample-link {
+  display: inline-block;
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(27, 42, 67, 0.3);
+}
+.sample-link:hover { text-decoration-color: currentColor; }
+.bundle .sample-link, .sticky-cta .sample-link {
+  color: #f3d9c8;
+  text-decoration-color: rgba(243, 217, 200, 0.4);
+}
 
 /* --- About / prose ------------------------------------------------------ */
 .prose { max-width: 720px; }
