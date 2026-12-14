@@ -8,6 +8,15 @@
   <meta name="google-site-verification" content="mm2AvUF5kzEraHo5kMLS0uVyujNFsmA5iH10Yg1U0Q8" />
   <meta name="naver-site-verification" content="6595c056ea7fc7627556ef169170a68372264c77" />
   {% seo %}
+  {% if site.ga4_id %}<!-- Google tag (gtag.js) · GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga4_id }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ site.ga4_id }}');
+  </script>
+  {% endif %}
   {% feed_meta %}
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#16181c" media="(prefers-color-scheme: dark)">

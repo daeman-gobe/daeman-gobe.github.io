@@ -9,6 +9,9 @@ description: >-
 lang: ko-KR
 timezone: Asia/Seoul
 
+# GA4 측정 ID (Google Analytics 4 · 속성 딸깍블로)
+ga4_id: G-0GPQBBLMWL
+
 # 주소 (사용자 사이트: <username>.github.io)
 url: https://daeman-gobe.github.io
 baseurl: ""
