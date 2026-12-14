@@ -95,7 +95,7 @@ author: 대만
 
 구간이 높으면 105만6,000원까지 늘어납니다.
 
-지방소득세 10%는 따로 붙습니다.
+위 금액은 지방소득세 10%까지 포함한 기준입니다.
 
 <figure><img src="/assets/images/2026-12-15-card-deduction-children-2026/06_card_tax.png" alt="400만원 공제가 만드는 세금 차이"><figcaption>400만원 공제가 만드는 세금 차이</figcaption></figure>
 
